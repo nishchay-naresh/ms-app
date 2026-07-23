@@ -1,0 +1,36 @@
+<main class="page">
+  <section class="card">
+    <h1>Customer Data</h1>
+    <p class="subtitle">Source: GET /api/v1/customers</p>
+
+    <p *ngIf="loading" class="status">Loading customer records...</p>
+    <p *ngIf="!loading && errorMessage" class="status error">{{ errorMessage }}</p>
+
+    <table *ngIf="!loading && !errorMessage && customers.length > 0" class="customer-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Mobile</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let customer of customers">
+          <td>{{ customer.customerId }}</td>
+          <td>{{ customer.customerName }}</td>
+          <td>{{ customer.email }}</td>
+          <td>{{ customer.mobileNumber }}</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p *ngIf="!loading && !errorMessage && customers.length === 0" class="status">No customer records found.</p>
+
+    <div class="actions">
+      <button type="button" class="refresh-btn" (click)="refreshCustomers()" [disabled]="loading">
+        Refresh Customers
+      </button>
+    </div>
+  </section>
+</main>
