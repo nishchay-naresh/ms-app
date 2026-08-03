@@ -1,0 +1,18 @@
+.app-header {
+  background: #004a6d;
+  color: #fff;
+  padding: 1rem 0;
+}
+
+.app-header-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+}

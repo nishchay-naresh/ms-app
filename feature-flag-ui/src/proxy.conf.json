@@ -1,0 +1,15 @@
+{
+  "/toggle": {
+    "target": "http://localhost:9020",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
+  "/product": {
+    "target": "http://localhost:9010",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}
+
